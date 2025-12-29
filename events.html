@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | Bano Qabil Sahiwal</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-[Poppins]">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full z-50 bg-blue-900 text-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+
+      <div class="flex items-center gap-3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbsbSkaoC8aIcB6U0HxDNJCaQnsuTbATOuuA&s"
+             class="h-10">
+        <h1 class="text-xl font-bold">Bano Qabil Sahiwal</h1>
+      </div>
+
+      <div class="hidden md:flex gap-6 font-medium">
+        <a href="banoqabil.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="faculty.html">Faculty</a>
+        <a href="events.html" class="underline">Events</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <button id="menuBtn" class="md:hidden">☰</button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-blue-800 px-4 pb-4">
+    <a class="block py-2" href="banoqabil.html">Home</a>
+    <a class="block py-2" href="courses.html">Courses</a>
+    <a class="block py-2" href="faculty.html">Faculty</a>
+    <a class="block py-2" href="events.html">Events</a>
+    <a class="block py-2" href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- EVENTS HERO -->
+<section class="pt-28 pb-16 bg-blue-900 text-white text-center">
+  <h1 class="text-4xl md:text-5xl font-bold mb-4">
+    Our Events
+  </h1>
+  <p class="text-lg">
+    Stay updated with our latest events and workshops
+  </p>
+</section>
+<!-- ================= MEDIA GALLERY ================= -->
+<section class="py-16 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6 text-blue-900">Bano Qabil Highlights</h2>
+
+    <!-- Facebook Public Video -->
+    <!-- Facebook Public Video -->
+<div class="flex justify-center mb-8">
+  <iframe 
+      src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/banoqabil.org/videos/9747905411959458/&show_text=0"
+      width="560" 
+      height="315"
+      style="border:none;overflow:hidden; max-width:100%;"
+      scrolling="no" frameborder="0"
+      allowfullscreen="true">
+  </iframe>
+</div>
+
+
+   <!-- Photo Gallery -->
+<div class="max-w-7xl mx-auto mt-12">
+
+  <h3 class="text-3xl font-bold text-center text-blue-900 mb-8">
+    Our Events & Activities
+  </h3>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Image 1 -->
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <div class="h-56 w-full overflow-hidden border-b-4 border-blue-600">
+        <img src="events1.jpeg.jpeg"
+             alt="Bano Qabil Event"
+             class="w-full h-full object-cover hover:scale-105 transition duration-500">
+      </div>
+      <div class="p-4 text-center">
+        <h4 class="text-lg font-semibold text-blue-800 mb-1">
+          Career Development Seminar
+        </h4>
+        <p class="text-gray-600 text-sm">
+          Motivational and career guidance session for students at Bano Qabil Sahiwal.
+        </p>
+      </div>
+    </div>
+
+    <!-- Image 2 -->
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <div class="h-56 w-full overflow-hidden border-b-4 border-blue-600">
+        <img src="events6.jpeg.jpeg"
+             alt="Bano Qabil Students"
+             class="w-full h-full object-cover hover:scale-105 transition duration-500">
+      </div>
+      <div class="p-4 text-center">
+        <h4 class="text-lg font-semibold text-blue-800 mb-1">
+          Student Training Session
+        </h4>
+        <p class="text-gray-600 text-sm">
+          Students actively participating in hands-on IT training programs.
+        </p>
+      </div>
+    </div>
+
+    <!-- Image 3 -->
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+      <div class="h-56 w-full overflow-hidden border-b-4 border-blue-600">
+        <img src="events3.jpeg.jpeg"
+             alt="IT Training Session"
+             class="w-full h-full object-cover hover:scale-105 transition duration-500">
+      </div>
+      <div class="p-4 text-center">
+        <h4 class="text-lg font-semibold text-blue-800 mb-1">
+          Practical IT Workshop
+        </h4>
+        <p class="text-gray-600 text-sm">
+          Practical learning environment guided by expert instructors.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+</section>
+ 
+
+<!-- Events Page -->
+   <div id="events-page" class="page">
+    <section class="pt-24 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50 to-white min-h-screen">
+     <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12">
+       <h2 id="events-page-title" class="text-4xl font-bold text-gray-900 mb-4">Upcoming Events</h2>
+       <p class="text-lg text-gray-600">Join us for workshops, seminars, and networking events</p>
+      </div>
+      <div class="space-y-6"><!-- Event 1 -->
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+        <div class="md:flex">
+         <div class="md:w-1/3 h-64 md:h-auto overflow-hidden"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&amp;h=400&amp;fit=crop" alt="Web Development Workshop" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-blue-600 h-full flex items-center justify-center\'><svg class=\'w-24 h-24 text-white\' fill=\'none\' stroke=\'currentColor\' viewBox=\'0 0 24 24\'><path stroke-linecap=\'round\' stroke-linejoin=\'round\' stroke-width=\'2\' d=\'M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4\' /></svg></div>';">
+         </div>
+         <div class="md:w-2/3 p-8">
+          <div class="flex items-start gap-4 mb-3">
+           <div class="bg-blue-600 text-white px-4 py-2 rounded-lg text-center min-w-[80px]">
+            <div class="text-2xl font-bold">
+             15
+            </div>
+            <div class="text-sm">
+             Jan 2024
+            </div>
+           </div>
+           <div class="flex-1">
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Web Development Workshop</h3>
+            <p class="text-gray-600 mb-4">Learn the fundamentals of modern web development with hands-on practice. Build your first responsive website!</p>
+           </div>
+          </div>
+          <div class="flex flex-wrap gap-4 text-sm text-gray-500"><span>⏰ 10:00 AM - 2:00 PM</span> <span>📍 Bano Qabil Campus, Sahiwal</span> <span>👥 Limited Seats</span>
+          </div>
+         </div>
+        </div>
+       </div><!-- Event 2 -->
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+        <div class="md:flex">
+         <div class="md:w-1/3 h-64 md:h-auto overflow-hidden"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&amp;h=400&amp;fit=crop" alt="AI &amp; Machine Learning Seminar" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-blue-600 h-full flex items-center justify-center\'><svg class=\'w-24 h-24 text-white\' fill=\'none\' stroke=\'currentColor\' viewBox=\'0 0 24 24\'><path stroke-linecap=\'round\' stroke-linejoin=\'round\' stroke-width=\'2\' d=\'M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z\' /></svg></div>';">
+         </div>
+         <div class="md:w-2/3 p-8">
+          <div class="flex items-start gap-4 mb-3">
+           <div class="bg-blue-600 text-white px-4 py-2 rounded-lg text-center min-w-[80px]">
+            <div class="text-2xl font-bold">
+             22
+            </div>
+            <div class="text-sm">
+             Jan 2024
+            </div>
+           </div>
+           <div class="flex-1">
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">AI &amp; Machine Learning Seminar</h3>
+            <p class="text-gray-600 mb-4">Discover the world of artificial intelligence and its applications in modern technology.</p>
+           </div>
+          </div>
+          <div class="flex flex-wrap gap-4 text-sm text-gray-500"><span>⏰ 3:00 PM - 6:00 PM</span> <span>🌐 Online via Zoom</span> <span>👥 Open for All</span>
+          </div>
+         </div>
+        </div>
+       </div><!-- Event 3 -->
+       <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+        <div class="md:flex">
+         <div class="md:w-1/3 h-64 md:h-auto overflow-hidden"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&amp;h=400&amp;fit=crop" alt="Career Guidance Session" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'bg-blue-600 h-full flex items-center justify-center\'><svg class=\'w-24 h-24 text-white\' fill=\'none\' stroke=\'currentColor\' viewBox=\'0 0 24 24\'><path stroke-linecap=\'round\' stroke-linejoin=\'round\' stroke-width=\'2\' d=\'M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z\' /></svg></div>';">
+         </div>
+         <div class="md:w-2/3 p-8">
+          <div class="flex items-start gap-4 mb-3">
+           <div class="bg-blue-600 text-white px-4 py-2 rounded-lg text-center min-w-[80px]">
+            <div class="text-2xl font-bold">
+             5
+            </div>
+            <div class="text-sm">
+             Feb 2024
+            </div>
+           </div>
+           <div class="flex-1">
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Career Guidance Session</h3>
+            <p class="text-gray-600 mb-4">Get expert advice on building a successful career in IT. Meet industry professionals and alumni.</p>
+           </div>
+          </div>
+          <div class="flex flex-wrap gap-4 text-sm text-gray-500"><span>⏰ 11:00 AM - 1:00 PM</span> <span>📍 Bano Qabil Campus, Sahiwal</span> <span>👥 All Students Welcome</span>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+
+<!-- FOOTER -->
+<footer class="bg-blue-900 text-white py-12 mt-12">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+
+    <!-- About -->
+    <div>
+      <h3 class="text-xl font-bold mb-3">Bano Qabil Sahiwal</h3>
+      <p class="text-gray-300">Empowering students with practical IT skills for a successful career in the digital economy.</p>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h3 class="text-xl font-bold mb-3">Contact Info</h3>
+      <p class="flex items-center gap-2">📍 Sahiwal, Punjab, Pakistan</p>
+      <p class="flex items-center gap-2">📞 +92 300 1234567</p>
+      <p class="flex items-center gap-2">✉️ info@banoqabil.edu.pk</p>
+    </div>
+
+    <!-- Social Media -->
+    <div>
+      <h3 class="text-xl font-bold mb-3">Follow Us</h3>
+      <div class="flex gap-4 mt-2">
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-white text-blue-900 hover:bg-blue-700 hover:text-white transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" class="w-5 h-5">
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-white text-blue-900 hover:bg-blue-700 hover:text-white transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" class="w-5 h-5">
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-white text-blue-900 hover:bg-blue-700 hover:text-white transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" class="w-5 h-5">
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-white text-blue-900 hover:bg-blue-700 hover:text-white transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" class="w-5 h-5">
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="mt-10 border-t border-white/30 pt-4 text-center text-yellow-400 font-semibold">
+    © 2025 Bano Qabil Sahiwal. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- Custom JS -->
+<script src="js/script.js"></script>
+</body>
+</html>

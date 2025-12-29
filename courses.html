@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bano Qabil Sahiwal - Courses</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/banoqabil.css">
+</head>
+
+<body class="font-[Poppins] bg-gray-50">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="fixed w-full z-50 bg-blue-900 text-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+
+      <div class="flex items-center gap-3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbsbSkaoC8aIcB6U0HxDNJCaQnsuTbATOuuA&s"
+             class="h-10">
+        <h1 class="text-xl font-bold">Bano Qabil Sahiwal</h1>
+      </div>
+
+      <div class="hidden md:flex gap-6 font-medium">
+        <a href="banoqabil.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="faculty.html">Faculty</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <button id="menuBtn" class="md:hidden">☰</button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-blue-800 px-4 pb-4">
+    <a class="block py-2" href="banoqabil.html">Home</a>
+    <a class="block py-2" href="courses.html">Courses</a>
+    <a class="block py-2" href="faculty.html">Faculty</a>
+    <a class="block py-2" href="events.html">Events</a>
+    <a class="block py-2" href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="pt-24 pb-12 text-center">
+  <h1 class="text-4xl md:text-6xl font-bold mb-4">Our Professional IT Courses</h1>
+  <p class="text-lg text-gray-600 mb-8">Choose from our wide range of courses to upgrade your skills for free</p>
+</section>
+
+<!-- ================= COURSES SECTION ================= -->
+<section class="pt-4 pb-20 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Course 1 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 hover:scale-105 hover:shadow-2xl border-2 border-transparent hover:border-blue-600">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop" alt="Web Development" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Web Development</h3>
+          <p class="text-gray-600 mb-4">Learn HTML, CSS, JavaScript, and modern frameworks to build stunning websites.</p>
+          <div class="flex items-center justify-between"><span class="text-sm text-gray-500">⏱️ 6 Months</span></div>
+        </div>
+      </div>
+
+      <!-- Course 2 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 hover:scale-105 hover:shadow-2xl border-2 border-transparent hover:border-blue-600">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Mobile App Development" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Mobile App Development</h3>
+          <p class="text-gray-600 mb-4">Create native and cross-platform mobile applications for iOS and Android.</p>
+          <div class="flex items-center justify-between"><span class="text-sm text-gray-500">⏱️ 6 Months</span></div>
+        </div>
+      </div>
+
+      <!-- Course 3 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 hover:scale-105 hover:shadow-2xl border-2 border-transparent hover:border-blue-600">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&h=400&fit=crop" alt="Graphic Design" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Graphic Design</h3>
+          <p class="text-gray-600 mb-4">Master design principles and tools like Adobe Photoshop and Illustrator.</p>
+          <div class="flex items-center justify-between"><span class="text-sm text-gray-500">⏱️ 4 Months</span></div>
+        </div>
+      </div>
+
+      <!-- Course 4 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 hover:scale-105 hover:shadow-2xl border-2 border-transparent hover:border-blue-600">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Data Science" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Data Science</h3>
+          <p class="text-gray-600 mb-4">Learn Python, machine learning, and data analysis for data-driven decisions.</p>
+          <div class="flex items-center justify-between"><span class="text-sm text-gray-500">⏱️ 8 Months</span></div>
+        </div>
+      </div>
+
+      <!-- Course 5 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 hover:scale-105 hover:shadow-2xl border-2 border-transparent hover:border-blue-600">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop" alt="Cloud Computing" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Cloud Computing</h3>
+          <p class="text-gray-600 mb-4">Master AWS, Azure, and cloud architecture for modern applications.</p>
+          <div class="flex items-center justify-between"><span class="text-sm text-gray-500">⏱️ 5 Months</span></div>
+        </div>
+      </div>
+
+      <!-- Course 6 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 hover:scale-105 hover:shadow-2xl border-2 border-transparent hover:border-blue-600">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop" alt="Cyber Security" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Cyber Security</h3>
+          <p class="text-gray-600 mb-4">Protect systems and networks from digital threats and attacks.</p>
+          <div class="flex items-center justify-between"><span class="text-sm text-gray-500">⏱️ 6 Months</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-blue-900 text-white py-12 mt-12">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+
+    <!-- About -->
+    <div>
+      <h3 class="text-xl font-bold mb-3">Bano Qabil Sahiwal</h3>
+      <p class="text-gray-300">Empowering students with practical IT skills for a successful career in the digital economy.</p>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h3 class="text-xl font-bold mb-3">Contact Info</h3>
+      <p class="flex items-center gap-2">📍 Sahiwal, Punjab, Pakistan</p>
+      <p class="flex items-center gap-2">📞 +92 300 1234567</p>
+      <p class="flex items-center gap-2">✉️ info@banoqabil.edu.pk</p>
+    </div>
+
+    <!-- Social Media -->
+    <div>
+      <h3 class="text-xl font-bold mb-3">Follow Us</h3>
+      <div class="flex gap-4 mt-2">
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-white text-blue-900 hover:bg-blue-700 hover:text-white transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" class="w-5 h-5">
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-white text-blue-900 hover:bg-blue-700 hover:text-white transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" class="w-5 h-5">
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-white text-blue-900 hover:bg-blue-700 hover:text-white transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" class="w-5 h-5">
+        </a>
+        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-white text-blue-900 hover:bg-blue-700 hover:text-white transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" class="w-5 h-5">
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="mt-10 border-t border-white/30 pt-4 text-center text-yellow-400 font-semibold">
+    © 2025 Bano Qabil Sahiwal. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- Custom JS -->
+<script src="js/script.js"></script>
+</body>
+</html>
